@@ -1,0 +1,9 @@
+# Shortcut / OS
+*.lnk
+.DS_Store
+Thumbs.db
+
+# LocalWP / WordPress lokal (tidak ikut repo)
+wp-content/uploads/
+wp-config.php
+*.log
